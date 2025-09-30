@@ -1,0 +1,13 @@
+```html
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8" />
+<title>קישור WeChat GMT</title>
+</head>
+<body>
+<p>חשבון הוויצאט של GMT home service</p>
+<a href="weixin://dl/officialaccounts?scene=115&username=GMTnaor">פתח את פרופיל WeChat</a>
+</body>
+</html>
+```
